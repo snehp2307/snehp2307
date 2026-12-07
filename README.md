@@ -1,8 +1,8 @@
-# Sneh Patel
+![Sneh Patel · Applied AI](assets/profile/signal.svg)
 
 I build applied AI tools for two kinds of investigations: finding the right source in a large collection, and figuring out what went wrong in a running system. I work with Python, retrieval-augmented generation (RAG), and the Model Context Protocol (MCP).
 
-[Current work](#current-work) · [Projects](#projects) · [Merged contributions](#merged-contributions)
+[![Current work](assets/profile/current-work.svg)](#current-work) &#160; [![Projects](assets/profile/projects.svg)](#projects) &#160; [![Merged contributions](assets/profile/merged-contributions.svg)](#merged-contributions)
 
 ## Current work
 
