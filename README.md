@@ -6,9 +6,7 @@ I'm an AI engineer. My recent projects tackle two problems: finding the right so
 
 ## Current work
 
-I'm working on the evidence an agent sees during incident triage. In Sentry, a breadcrumb can be recorded *after* the error. My patch returns the event timestamp and flags later breadcrumbs so an agent can tell which activity might have led up to the failure. [Follow the Sentry patch](https://github.com/getsentry/toolkit/pull/2954)
-
-[See what I’m working on now →](https://github.com/pulls?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Asnehp2307+-user%3Asnehp2307)
+I'm working on how an incident triage agent uses timestamps to tell which events could have contributed to a failure.
 
 ## Projects
 
